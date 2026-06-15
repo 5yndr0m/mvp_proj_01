@@ -13,20 +13,19 @@ import (
 	"github.com/gofiber/fiber/v3/middleware/logger"
 	recoverer "github.com/gofiber/fiber/v3/middleware/recover"
 	"github.com/joho/godotenv"
-	_ "github.com/syetalabs/CMS-Backend/docs"
+	_ "github.com/5yndr0m/mvp_proj_01/docs"
 
-	"github.com/syetalabs/CMS-Backend/database"
-	"github.com/syetalabs/CMS-Backend/routes"
-	"github.com/syetalabs/CMS-Backend/scheduler"
-	"github.com/syetalabs/CMS-Backend/utils"
+	"github.com/5yndr0m/mvp_proj_01/database"
+	"github.com/5yndr0m/mvp_proj_01/routes"
+	"github.com/5yndr0m/mvp_proj_01/scheduler"
+	"github.com/5yndr0m/mvp_proj_01/utils"
 )
 
-// @title           Nimal Senanayake Academy of Performing Arts CMS API
+// @title           CMS Backend API
 // @version         1.0
-// @description     Backend API for Nimal Senanayake Academy of Performing Arts Class Management System. Handles students, teachers, classes, schedules, attendance, invoicing and financial reporting.
-// @contact.name    Nimal Senanayake Academy of Performing Arts
-// @contact.email   admin@nsapa.lk
-// @host            cms-backend-icni.onrender.com
+// @description     Backend API for Class Management System
+// @contact.name    Support
+// @contact.email   support@example.com
 // @BasePath        /api
 // @schemes         http https
 
@@ -109,7 +108,7 @@ func main() {
 		html := `<!DOCTYPE html>
 <html>
 <head>
-    <title>Nimal Senanayake Academy of Performing Arts CMS API</title>
+    <title>CMS Backend API</title>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="https://unpkg.com/swagger-ui-dist@5/swagger-ui.css">
